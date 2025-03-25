@@ -1,5 +1,3 @@
-# Project Overview
-
 ## Main Goal/Objective Of The Project 
 Universal Studios Singapore (USS) faces challenges in accurately forecasting visitor numbers, resulting in inefficient resource allocation and crowd management issues. These inefficiencies contribute to longer wait times and diminished guest satisfaction. We will leverage data analytics and predictive modelling to enhance attendance forecasting, optimize operations and improve overall guest experience.
 
