@@ -1,7 +1,7 @@
 Business Question: How willing are people in wearing a digital watch and how feasible and impactful is IOT in a theme park?
 
 Explore the use of IOT devices (e.g., wearables, smart devices) for real time data collection
-Data and Analysis: Analysis of ‘uss_survey_responses’ shows that 50.31% are willing to wear a digital watch, 31.9% are not, and 17.79% are undecided. While adoption potential is strong, a sizable uninterested group suggests a need for targeted marketing. Only satisfaction with queuing and crowd management show slight negative correlations with willingness to adopt.
+Analysis of ‘uss_survey_responses’ shows that 50.31% are willing to wear a digital watch, 31.9% are not, and 17.79% are undecided. While adoption potential is strong, a sizable uninterested group suggests a need for targeted marketing. Only satisfaction with queuing and crowd management show slight negative correlations with willingness to adopt.
 
 Evaluate their impact on predictive accuracy and operational flexibility
 Analysis of ‘WifiSurvey’ and ‘WifiData’ shows that IoT wearables are feasible in theme parks, supported by average download/upload speeds of 44/61 Mbps and -58 dBm signal strength. Yet, 30–40% of users report connectivity issues, requiring network improvements. 
