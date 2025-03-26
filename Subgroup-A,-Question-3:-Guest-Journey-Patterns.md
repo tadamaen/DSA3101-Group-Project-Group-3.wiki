@@ -2,7 +2,7 @@
 
 ### Business Question
 
-**How do common guest journey patterns provide opportunities for personalisation and operational improvements, across segments? **
+**How do common guest journey patterns provide opportunities for personalisation and operational improvements, across segments?**
 
 ### Data And Analysis
 Based on survey results, we analysed overall visitor journey transition patterns and patterns for each cluster.
