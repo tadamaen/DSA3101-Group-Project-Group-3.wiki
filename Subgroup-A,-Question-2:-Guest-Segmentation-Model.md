@@ -1,7 +1,7 @@
 ## Guest Segmentation Model
 
 ### Business Question
-#### What are the key guest segments and their traits?
+**What are the key guest segments and their traits?**
 
 ### Data and Analysis
 Data from our survey results were cleaned, engineered with PCA and fitted into k-means.
