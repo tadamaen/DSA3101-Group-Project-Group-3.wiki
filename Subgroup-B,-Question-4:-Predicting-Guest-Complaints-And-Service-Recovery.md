@@ -2,7 +2,7 @@
 
 ### Business Question
 
-**How can we leverage historical review data to proactively detect and address guest complaints, improving satisfaction, protecting its online reputation, and driving repeat visits?**
+**How can we leverage review data to proactively detect and address guest complaints, improving satisfaction, protecting its online reputation, and driving repeat visits?**
 
 
 ### Data And Analysis 
