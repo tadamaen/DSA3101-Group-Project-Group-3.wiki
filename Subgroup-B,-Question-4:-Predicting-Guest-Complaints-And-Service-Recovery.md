@@ -18,6 +18,6 @@ Image 1: _TF-IDF word cloud of visitor complaints at Universal Park, highlightin
 
 ### Business Impact
 
-Identifying dissatisfied guests through surveys enables early intervention and reduces negative reviews. Timely, thoughtful service recovery builds loyalty, while recurring feedback themes guide continuous improvement for a better overall guest experience
+Identifying dissatisfied guests through surveys enables early intervention and reduces negative reviews. Timely, thoughtful service recovery builds loyalty, while recurring feedback themes guide continuous improvement for a better overall guest experience.
 
 
