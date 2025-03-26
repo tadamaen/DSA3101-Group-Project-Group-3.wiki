@@ -7,7 +7,7 @@ How can we predict visitor demand for attractions and services using historical 
 Historical average wait times from Thrill Seek, along with weather data (temperature, rainfall) from Meteorological Services Singapore was used. Events and holidays (public, school)  were included as external factors. Feature engineering was conducted to create variables - day of the week, ride type, and thrill level. To capture non-linear relationships, machine learning models XGBoost and RandomForest were explored for wait time prediction. ARIMA was also explored.
 
 ### Key Insights
-Across machine learning models, hourly wait time predictions for a single ride have lower R² due to greater variance, while aggregated average wait times show higher RMSE since averaging loses time-based patterns, reducing predictive accuracy.
+Across machine learning models, hourly wait time predictions for a single ride have lower R² due to greater variance, while aggregated average wait times show higher RMSE since averaging loses time-based patterns reduces predictive accuracy.
 
 <img width="600" alt="Screenshot 2025-03-26 at 4 04 18 PM" src="https://github.com/user-attachments/assets/900c235f-ed1d-454a-8f89-bdcfdaf8fbcd" />
 
