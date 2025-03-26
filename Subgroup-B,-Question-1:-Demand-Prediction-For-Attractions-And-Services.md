@@ -11,7 +11,7 @@ Across machine learning models, hourly wait time predictions for a single ride h
 
 Figure 1: Predictions of hourly wait times on 28 February 2025 for Accelerator Ride, using XGBoost
 
-<img src="https://media-hosting.imagekit.io//974ad3a451ef42aa/Screenshot%25202025-03-26%2520at%25204.04.07%25E2%2580%25AFPM.png?Expires=1837584298&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=QBSaHfxQLI7rAXAmG9a3MAGXCnb1Mz-G5BLOelAn0xU74Rx7Yfp~M9ZK5Eciij1h0hBbWom8Gi3tj0RUIaCp6WWaE4z~Yu8dvqlPsXZJNnHA8ArWFi7UZTtjLdLpYAoiTCC9qjhCAOuKp9H0fJY-2WK6G6ZesbMTRjXXmm-zSqNlX3dhiXaOdMf18MMEcXP7g3O6c9~7nVmMKhBMx9H2mliLOSi7bRHH7UfLrKzu1Gg4B0kJL~0LDlv1A~~hZ3yUAdBJO9olGlmJTZQN90f7ODDMlidxeYB-fR8rtKPAameYmX2DD3~De7JuY4kpEevJ1aVNIABAto7xUSrRY2sgMw__" alt="Screenshot" width="600" />
+<img src="https://media-hosting.imagekit.io//b835a52a84df4f48/Screenshot%25202025-03-26%2520at%25204.04.07%25E2%2580%25AFPM.png?Expires=1837586131&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=06cy95c4pq8-CCPRT1kuotLytgYoEgQqcdI6z6~d-UlzTNJRyV4dGe1m~TqZ5~jKigOFAP6ReNsLCpoxsbdkS9BjA-UJI8hGV0VpjvY01oE5CU5oEbZPmIS4LZWWZF2Vf8X43JjWruEMKIJIcPhyLWOZmnFVntJ~mEbfkuJFc~kPPYIhZPf~AAtKIQFlXzxSMp7AVKl3lan1wXjg3idghhPX9Use1d6TtLj5oiEPqx6c6jx6dInVgl0Ro~gSEFBKHhtfNhQ7~HmRz3ZDw7OGOLgQiSlazbBxdkp6UWn6FUdoEmFdZ4couq-5MPl-Kxl50HRAKWQ15vmiAOsIlJZXew__" alt="Screenshot" width="600" />
 
 Figure 2: Predictions of average wait times for each ride for February 2025, using XGBoost
 
