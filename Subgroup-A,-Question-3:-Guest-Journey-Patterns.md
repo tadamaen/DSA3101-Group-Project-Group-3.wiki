@@ -9,8 +9,8 @@ From the survey results, we examined general visitor journey transitions and var
 
 ### Key Insights
 ![image](https://github.com/user-attachments/assets/d1880066-13b7-4ea6-90f1-9be7f576da8b)
-
 * Visitors like to visit roller coasters in the morning, eateries in the afternoon, souvenirs and roadshows in the evening.
+
 * Cluster 0 loves other rides and roadshows. 
 * Cluster 1 loves other rides and 3d/4d experience. 
 * Cluster 2 loves roadshows from evening to night. 
