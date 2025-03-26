@@ -7,11 +7,11 @@ Historical average wait times from Thrill Seek, along with weather data (tempera
 ### Key Insights
 Across machine learning models, hourly wait time predictions for a single ride have lower R² due to greater variance, while aggregated average wait times show higher RMSE since averaging loses time-based patterns, reducing predictive accuracy.
 
-<img width="877" alt="Screenshot 2025-03-26 at 4 04 18 PM" src="https://github.com/user-attachments/assets/900c235f-ed1d-454a-8f89-bdcfdaf8fbcd" />
+<img width="600" alt="Screenshot 2025-03-26 at 4 04 18 PM" src="https://github.com/user-attachments/assets/900c235f-ed1d-454a-8f89-bdcfdaf8fbcd" />
 
 Figure 1: Predictions of hourly wait times on 28 February 2025 for Accelerator Ride, using XGBoost
 
-<img width="890" alt="Screenshot 2025-03-26 at 4 04 07 PM" src="https://github.com/user-attachments/assets/72274ea5-a123-48cf-a641-ddbee6246c25" />
+<img width="600" alt="Screenshot 2025-03-26 at 4 04 07 PM" src="https://github.com/user-attachments/assets/72274ea5-a123-48cf-a641-ddbee6246c25" />
 
 Figure 2: Predictions of average wait times for each ride for February 2025, using XGBoost
 
