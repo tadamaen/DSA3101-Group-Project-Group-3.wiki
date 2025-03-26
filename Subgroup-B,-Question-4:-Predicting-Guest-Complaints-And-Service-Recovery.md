@@ -19,6 +19,6 @@ Image 1: _TF-IDF word cloud of visitor complaints at Universal Park, highlightin
 
 ### Business Impact
 
-By identifying dissatisfied guests through post-visit surveys, we can address concerns early and reduce the chances of negative public reviews. When we respond quickly with thoughtful service recovery, like personal outreach or compensation, we have a better chance of turning the experience around and building loyalty. Over time, recurring themes in guest feedback help us spot areas for improvement and make smarter decisions about where to focus our efforts, ultimately creating a better experience for everyone.
+Identifying dissatisfied guests through surveys enables early intervention and reduces negative reviews. Timely, thoughtful service recovery builds loyalty, while recurring feedback themes guide continuous improvement for a better overall guest experience
 
 
