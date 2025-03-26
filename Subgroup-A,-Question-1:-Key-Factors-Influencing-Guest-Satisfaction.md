@@ -6,7 +6,7 @@
 
 ### Data And Analysis 
 
-We conducted a survey to assess overall guest satisfaction at USS, capturing ratings on specific categories such as ticketing information accessibility and crowd management. To evaluate current satisfaction levels against industry benchmarks, we leveraged business metrics like Net Promoter Score (NPS).
+We conducted a survey to assess overall guest satisfaction at USS, capturing ratings on specific categories such as ticketing information accessibility and crowd management. To evaluate current satisfaction levels against industry benchmarks, we leveraged business metrics like Net Promoter Score (NPS) and Customer Satisfaction Score (CSAT).
 
 ### Key Insights
 
