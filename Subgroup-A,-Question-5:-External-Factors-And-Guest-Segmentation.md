@@ -10,7 +10,7 @@ Survey data was used to analyse each cluster’s sensitivity to external factors
 
 ### Key Insights
 
-Cluster 0, 1 and 2 visits during school holidays, with 0 also visiting on weekends. 1 and 2 are highly cost- and weather-sensitive. 3 and 4 prefer school holidays and weekdays. 5 and 6 dominate public holidays. 4 and 5 are event-driven and least cost-sensitive. 4 and 6 are least weather-sensitive.
+Cluster 0, 1 and 2 visits during school holidays, with 0 also visiting on weekends. 1 and 2 are highly cost and weather-sensitive. 3 and 4 prefer school holidays and weekdays. 5 and 6 dominate public holidays. 4 and 5 are event-driven and least cost-sensitive. 4 and 6 are least weather-sensitive.
 
 Image 1: Preferred Visit Periods By Cluster 
 
