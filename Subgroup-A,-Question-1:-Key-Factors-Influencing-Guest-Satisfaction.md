@@ -18,7 +18,7 @@ Image 1: Respondant Types (Promoters, Passives, Detractors) Based On Overall Sat
 
 Image 2: The Mean Importance Of Various Factors Of USS, Ranked From Most To Least Important 
 
-<img src="https://media-hosting.imagekit.io//47edc49d7d514635/Photo%202.jpg?Expires=1837524742&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=JzhYVRB3XiHxVBaqXWtwGLsKUs2tIyec0ahYgiBXDbeoQs5tJeE71JMQmFgRcuHpFZkRh0jyUlG6sHN-~WeH1G7tG9IW0epydGOtkmbFiQtwbkajEWmkyiDakIgDeU-Cn5WqgT0Z6UKkrG78jEEgANlPcpbu71mpxDlS2kBRL~oTddjLmMTed7qGGTVHp5k4RH2TYAuz2-5p4EeofRQMLTYgJEkGr4BJjK9hL--hMEvZQm5ROO6~ZFKPB3tL2LoYS79-LN2n5CngQv8LxLrzP0u0Ip5EOzCq4zogs7aIyJRk-EnNj8QTr~mtd4OTtpeNVgeApFTgI3LeN~ic42NO3g__" alt="Photo 2" width="700"/>
+<img src="https://media-hosting.imagekit.io//47edc49d7d514635/Photo%202.jpg?Expires=1837524742&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=JzhYVRB3XiHxVBaqXWtwGLsKUs2tIyec0ahYgiBXDbeoQs5tJeE71JMQmFgRcuHpFZkRh0jyUlG6sHN-~WeH1G7tG9IW0epydGOtkmbFiQtwbkajEWmkyiDakIgDeU-Cn5WqgT0Z6UKkrG78jEEgANlPcpbu71mpxDlS2kBRL~oTddjLmMTed7qGGTVHp5k4RH2TYAuz2-5p4EeofRQMLTYgJEkGr4BJjK9hL--hMEvZQm5ROO6~ZFKPB3tL2LoYS79-LN2n5CngQv8LxLrzP0u0Ip5EOzCq4zogs7aIyJRk-EnNj8QTr~mtd4OTtpeNVgeApFTgI3LeN~ic42NO3g__" alt="Photo 2" width="600"/>
 
 Image 3: The Top Unsatisfaction Reasons For The Various Factors Of USS
 
