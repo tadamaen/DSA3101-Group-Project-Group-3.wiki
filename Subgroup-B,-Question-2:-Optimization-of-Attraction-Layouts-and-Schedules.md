@@ -5,7 +5,7 @@ How can we optimize attraction layouts and schedules to enhance guest satisfacti
 
 
 ### **Data and Analysis** 
-We utilized Agent-Based Modeling to create visitor distributions for 30-minute intervals for an average day. Attraction popularity was converted to weights, simulating movements. We adjusted ride capacities(1), reduced buffer times between ride cycles(2) and rotated zones(3). Analyzing the dissatisfaction factors from our survey responses, we identified that wait time is a significant in impacting guest satisfaction, especially for rides.
+We utilized ABM to simulate visitor distributions for an average day. We adjusted ride capacities(1), reduced buffer times between rides(2) and rotated zones(3). Analyzing the dissatisfaction factors from survey responses, we identified that a reduction in wait time can boost guest satisfaction, especially for rides.
 
 
 ![Screenshot 2025-03-24 214614](https://github.com/user-attachments/assets/e9e5f209-d66e-42dd-9232-512ac1ab6834)
@@ -14,7 +14,7 @@ We utilized Agent-Based Modeling to create visitor distributions for 30-minute i
 
 
 ### **Key Insight** 
-Reducing buffer times between rides was most significant on lowering overall wait times. This was especially true for rides, with limited information available to map the flow for eateries and souvenir shops accurately. Reducing overall wait time helped increase guest satisfaction. 
+Reducing buffer times was most significant in lowering wait times, especially for rides. Limited information was available to map the flow for eateries and souvenir shops accurately. 
 
 ![Screenshot 2025-03-25 233124](https://github.com/user-attachments/assets/fdf99186-2ba4-4fd4-80e1-b7ef14a93939)
 
