@@ -7,7 +7,7 @@
 
 ### Data And Analysis 
 
-Using a dataset of over 50,000 TripAdvisor reviews for USS, we combined review text and titles to classify reviews as "complaints" (1–2 stars) or "non-complaints" (3–5 stars). A TF-IDF vectorizer paired with an SVM model was used for classification, and Latent Dirichlet Allocation (LDA) was applied to identify recurring themes within the complaints.
+Using 50,000+ TripAdvisor reviews, we classified complaints (1–2 stars) vs. non-complaints (3–5 stars) using TF-IDF and an SVM model. LDA was then applied to extract common themes from complaint reviews.
 
 ### Key Insights
 
