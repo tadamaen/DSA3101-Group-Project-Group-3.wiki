@@ -8,6 +8,8 @@ By leveraging data-driven journey mapping and analysis, USS can gain deep insigh
 
 This study explores how Universal Studios Singapore can harness advanced data analytics, machine learning, and real-time feedback to enhance every aspect of the visitor journey. By integrating guest movement tracking, sentiment analysis, and predictive modeling, USS can craft a more engaging, efficient, and enjoyable experience—turning every visit into a magical adventure.
 
+## Members Contributions
+
 | Subgroup A Members       | Subgroup B Members        |
 |--------------------------|---------------------------|
 | Yu Zifan                 | Tan Jone Lung, Jayden     |
