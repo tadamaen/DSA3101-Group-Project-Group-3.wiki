@@ -6,11 +6,11 @@
 
 ### Data And Analysis 
 
-We conducted a survey gathering approximately 500 responses to assess overall guest satisfaction at USS. The survey captures ratings on specific categories such as ticketing information accessibility and crowd management. To evaluate current satisfaction levels against industry benchmarks, we leveraged business metrics like Customer Satisfaction Score (CSAT) and Net Promoter Score (NPS).
+We conducted a survey to assess overall guest satisfaction at USS, capturing ratings on specific categories such as ticketing information accessibility and crowd management. To evaluate current satisfaction levels against industry benchmarks, we leveraged business metrics like Net Promoter Score (NPS).
 
 ### Key Insights
 
-Overall guest satisfaction is currently below expectations, with more detractors than promoters. Key influential factors affecting guest satisfaction include staff helpfulness, cleanliness and crowd management. Reasons for customers’ dissatisfaction include long waiting times and high prices at eateries and souvenir shops.
+Overall guest satisfaction is currently low, with more detractors than promoters. Key influential factors affecting guest satisfaction include staff helpfulness, cleanliness and crowd management. Reasons for customers’ dissatisfaction include long waiting times and high prices at eateries and souvenir shops.
 
 Image 1: Respondant Types (Promoters, Passives, Detractors) Based On Overall Satisfaction Scores
 
@@ -27,5 +27,5 @@ Image 3: The Top Unsatisfaction Reasons For The Various Factors Of USS
 
 ### Business Impact
 
-To enhance customer satisfaction, we address key pain points by implementing strategies such as increasing staff deployment to minimize waiting times, offering food and merchandise discounts to alleviate customer costs and ensuring adequate staffing to manage crowd control.
+To enhance customer satisfaction, we recommend implementing strategies such as offering food and merchandise discounts to alleviate customer costs and increasing staff deployment to minimize waiting times and manage crowds.
 
