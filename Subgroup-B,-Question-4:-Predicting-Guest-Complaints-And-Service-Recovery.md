@@ -11,7 +11,7 @@ Using 50,000+ TripAdvisor reviews, we classified complaints (1–2 stars) vs. no
 
 ### Key Insights
 
-The model performs well overall with a 94% accuracy and strong precision and recall for non-complaints. It also shows reasonable performance in identifying complaints, with a precision of 0.62 and recall of 0.64, which is notable given the smaller number of complaint samples (792 vs. 9389). 
+The model achieved 94% accuracy, with strong precision and recall for non-complaints. Despite fewer complaint samples (792 vs. 9,389), it maintained reasonable performance in detecting complaints (precision: 0.62, recall: 0.64).
 
 ![](https://media-hosting.imagekit.io//c25fcdd1b8bf4a60/Screenshot%202025-03-25%20at%206.48.00%E2%80%AFAM.png?Expires=1837560529&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=Xyt7KJEpmEwZ5qgWzzqyVlMGphZNRw-Xafi~Erm1vlPQx4hnyt9-sHYTZ7~Iol9gTslrtK-hFDW0auA-eO~JeMiBdvAW3zuy-bQ4m420syI0bz8N74LmeU7FowsJR2vUFgf5KWTqxO5VdeirDfftgML2~8kx~bJtbb1cM9BJxO6KePgreSpjkmrQqDBIfBlG2mitifHE43Jr68mWU9GwmZoSd9GBVCrptGVBINpY9NTwT57ZOj~edEHOzGQz~~qVhXOJgS0BbyJY~PcA6rg4R-OAGmU7cyKzob3gqhvhsxIYnEB5Hy9-W1RKjB~dYncfJ0ynC4BZMAbbEOl3qSsDvg__)
 
