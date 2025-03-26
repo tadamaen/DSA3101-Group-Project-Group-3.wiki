@@ -1,9 +1,9 @@
- **Business Question:**How can we leverage historical review data to proactively detect and address guest complaints, improving satisfaction, protecting its online reputation, and driving repeat visits?
+ **Business Question:** How can we leverage historical review data to proactively detect and address guest complaints, improving satisfaction, protecting its online reputation, and driving repeat visits?
 
 
 **Data and Analysis:** Using a dataset of over 50,000 TripAdvisor reviews for USS, we combined review text and titles to classify reviews as "complaints" (1–2 stars) or "non-complaints" (3–5 stars). A TF-IDF vectorizer paired with an SVM model was used for classification, and Latent Dirichlet Allocation (LDA) was applied to identify recurring themes within the complaints.
 
-**Key Insight:**The model accurately flags complaints. Common issues include long wait times, staff service, ride availability, and pricing.
+**Key Insight:** The model accurately flags complaints. Common issues include long wait times, staff service, ride availability, and pricing.
 
 ![](https://media-hosting.imagekit.io//c25fcdd1b8bf4a60/Screenshot%202025-03-25%20at%206.48.00%E2%80%AFAM.png?Expires=1837560529&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=Xyt7KJEpmEwZ5qgWzzqyVlMGphZNRw-Xafi~Erm1vlPQx4hnyt9-sHYTZ7~Iol9gTslrtK-hFDW0auA-eO~JeMiBdvAW3zuy-bQ4m420syI0bz8N74LmeU7FowsJR2vUFgf5KWTqxO5VdeirDfftgML2~8kx~bJtbb1cM9BJxO6KePgreSpjkmrQqDBIfBlG2mitifHE43Jr68mWU9GwmZoSd9GBVCrptGVBINpY9NTwT57ZOj~edEHOzGQz~~qVhXOJgS0BbyJY~PcA6rg4R-OAGmU7cyKzob3gqhvhsxIYnEB5Hy9-W1RKjB~dYncfJ0ynC4BZMAbbEOl3qSsDvg__)
 
