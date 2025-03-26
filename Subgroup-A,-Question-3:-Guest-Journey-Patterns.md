@@ -10,6 +10,7 @@ From the survey results, we examined general visitor journey transitions and var
 ### Key Insights
 * Visitors like to visit roller coasters in the morning, eateries in the afternoon, souvenirs and roadshows in the evening.
 <img src="https://media-hosting.imagekit.io/63f708c555e24c1f/Unknown-4.png?Expires=1837594461&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=BMChRIVK8thBl~tejLaYX3pwAooYOt0BJTdM258kTB6g2UsbS1HsT9HRDPi5UhuJgLID2sju7gBAtuM4Xyc5WekKgnOdx-I1L7anrQU6af5jhcW1e61RpG1SfjeXOSYxzUO9lCSNKyCF7GfFTYJy2iby-WzNBo7bQP-WKfJjpczINEZkpd1sPVm79citA9Z2D5g49tOteSTx905ljICUh07I~waF6BvOmMGj09~PJo-3ekVlt-BVoC-A8j~Y9a4~dFlpbQQN2KbGFD5FAztVKXRJIVA65zR1Gx39rz8tRtNGSDNP28~2FKMR-GtFFUdsVrBvlL0IpA9oApR~wU1Z4Q__" width="900" height="800" alt="Unknown-4.png" />
+
 ***
 
 * Cluster 0 loves other rides and roadshows. 
