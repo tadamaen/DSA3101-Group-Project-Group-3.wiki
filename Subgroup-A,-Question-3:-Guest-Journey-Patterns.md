@@ -5,7 +5,7 @@
 **How do common guest journey patterns provide opportunities for personalisation and operational improvements?**
 
 ### Data And Analysis
-From the survey results, we examined the overall and top 10 visitor journey transitions of USS, as well as the top 5 transition routes across individual clusters (determined from Subgroup A, Question 2).
+From the survey results, we examined the overall and top 10 visitor journey transitions of USS, as well as the top 5 transition routes across individual clusters (determined from Subgroup A, Question 2) by using Sankey diagrams from NetworkX. 
 
 ### Key Insights
 
