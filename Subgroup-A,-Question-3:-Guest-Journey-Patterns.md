@@ -5,22 +5,26 @@
 **How do common guest journey patterns provide opportunities for personalisation and operational improvements?**
 
 ### Data And Analysis
-From the survey results, we examined general visitor journey transitions and variations across individual clusters.
+From the survey results, we examined the overall and top 10 visitor journey transitions of USS, as well as the top 5 transition routes across individual clusters (determined from Subgroup A, Question 2).
 
 ### Key Insights
-* Visitors like to visit roller coasters in the morning, eateries in the afternoon, souvenirs and roadshows in the evening.
-<img src="https://media-hosting.imagekit.io/63f708c555e24c1f/Unknown-4.png?Expires=1837594461&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=BMChRIVK8thBl~tejLaYX3pwAooYOt0BJTdM258kTB6g2UsbS1HsT9HRDPi5UhuJgLID2sju7gBAtuM4Xyc5WekKgnOdx-I1L7anrQU6af5jhcW1e61RpG1SfjeXOSYxzUO9lCSNKyCF7GfFTYJy2iby-WzNBo7bQP-WKfJjpczINEZkpd1sPVm79citA9Z2D5g49tOteSTx905ljICUh07I~waF6BvOmMGj09~PJo-3ekVlt-BVoC-A8j~Y9a4~dFlpbQQN2KbGFD5FAztVKXRJIVA65zR1Gx39rz8tRtNGSDNP28~2FKMR-GtFFUdsVrBvlL0IpA9oApR~wU1Z4Q__" width="900" height="800" alt="Unknown-4.png" />
 
-***
+Image 1: Top 10 Visitor Journey Transitions Of USS
 
-* Cluster 0 loves other rides and roadshows. 
-* Cluster 1 loves other rides and 3d/4d experience. 
-* Cluster 2 loves roadshows from evening to night. 
-* Cluster 3 loves roller coasters and other rides even at night. 
-* Cluster 4 loves rotating between rollercoasters and roadshows in the day and roadshows at night. 
-* Cluster 5 loves roadshows in the early afternoon and at night. 
-* Cluster 6 loves souvenir shopping and performance.
+<img src="https://media-hosting.imagekit.io/29e3b8e8a2b649ff/photo_2025-03-29_11-38-50.jpg?Expires=1837827554&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=TnD1X6o5dh~276EVB844dARk0Sn2b-olc9oI5K-3sb5LTY4LZiZWt39FiexYAKaxOgNTsObhQdvOSfv4mDxdIPup3KwP1KYX-eFkZRoyjmJk4lfRVZsyAAQ4-N3fztXt3u0GPscoGXGnk7MrpUqkZCu1xQza-rb5048-fQlts5OF3TLuPSJ6PZvcM7e~1JjBtgT~XWDbLzXvQd0mtENAoO91ez1Zcc9hPvMHXccvC1ln0rCi2AN~PDuSiLWwBOrkTPWcrQFLAyZw5BjfZlC3BIEDRCxa9S-jZcXW81satYNiFf0Ctz9dNqGwV0wkgJakiaIQJ3tFoNATCcrV37b-UA__" width="1000">
+
+Image 2: Top 5 Visitor Journey Transitions For A Cluster (Cluster 1 As An Example) 
+
+<img src="https://media-hosting.imagekit.io/d6c77da691484180/photo_2025-03-29_11-44-08.jpg?Expires=1837827863&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=UdFQxGGWlP5IuOrs5iX8thh5vDawl1dgCxFdjvpygJZZ~IBNPHJtSg6rclQUkB9A6M3d4YKDgOYEkJAIfx-IH0sLd9CXGapcHMpUdWUgyJ~ECctyANfoWwLCtJQx4YON8fMh71IVc5q3kG2CfRrzrdQepVX~XDdlvHrMoswsk55rbMSYpvKgxhjp134pWHI2nUkf5SPoAjPvWGqB3vuvPpGcrCNmRLU5Wa2xP-7b14fYWCrZqNZxJxxD0YarQmIN~cmxWm365MTweAN3DYlcUzpOyfKHv1eWFvZkfvshnT4yN49GNw0K~84-0PZykjbHxefdkihhY-BxCjwjeQzL2A__" width="1000">
+
+* Souvenir Purchases Are Common in the Evening 
+* Roller Coasters Gain Popularity in the Afternoon 
+* Water Rides Are Popular in the Afternoon 
+* 3D/4D Attractions Have a Strong Night Appeal
+* Eateries and Shows Influence Midday Choices
+* No Transitions From Early Morning To Late Morning For All Clusters
 
 ### Business Impact
-* Opportunity for a more personalised experience by providing targeted recommendations for each cluster. 
+* Opportunity for a more personalized experience by providing targeted recommendations for each cluster. 
 * Use journey patterns to stagger showtimes or open alternate paths to manage congestion. 
+* USS can strategically allocate resources such as staff and food service availability to reduce bottlenecks and improve efficiency.
