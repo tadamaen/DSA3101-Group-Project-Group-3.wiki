@@ -27,7 +27,7 @@ The clusters can be explained as such
             <tr>
                 <td>0</td>
                 <td><b>All-Rounder</b></td>
-                <td>A mix of visitors like families, friends, and solo travelers. Prefers a variety of attractions.</td>
+                <td>A mix of visitors like families, friends, and solo travelers. Prefers attraction variety.</td>
             </tr>
             <tr>
                 <td>1</td>
@@ -46,17 +46,17 @@ The clusters can be explained as such
             </tr>
                 <td>4</td>
                 <td><b>Young Family Planner</b></td>
-                <td>Child-focused group, preferring planning, shows, and special events. Visits on public holidays.</td>
+                <td>Child-focused, preferring planning, shows, and special events. Visits on public holidays.</td>
             </tr>
             <tr>
                 <td>5</td>
                 <td><b>Budget-Conscious Adventurer</b></td>
-                <td>Young adult locals prioritising cost, weather, and efficiency. Balances spontaneous exploration with queue management.</td>
+                <td>Young adult locals prioritising cost, weather, and efficiency. Spontaneous exploration with queue management.</td>
             </tr>
             <tr>
                 <td>6</td>
                 <td><b>Event Enthusiast</b></td>
-                <td>Tourists who visit for special events and prioritize shows and standard rides. Enjoys weekdays and public holidays.</td>
+                <td>Tourists visiting for special events. Prioritizes shows and standard rides. Enjoys weekdays and public holidays.</td>
             </tr>
         </tbody>
     </table>
