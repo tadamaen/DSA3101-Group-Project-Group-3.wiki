@@ -26,37 +26,37 @@ The clusters can be explained as such
         <tbody>
             <tr>
                 <td>0</td>
-                <td><b><i>Young Tourists</i></b></td>
-                <td>Spontaneously try all features, visits with family.</td>
+                <td>**All-Rounder**</td>
+                <td>A mix of visitors like families, friends, and solo travelers. Prefers a variety of attractions.</td>
             </tr>
             <tr>
                 <td>1</td>
-                <td><b><i>Leisure Young Locals</i></b></td>
-                <td>Similar to cluster 3, but more keen on special events.</td>
+                <td>**Thrill-Seeking Socialite**</td>
+                <td>Young adults visiting with friends. Prefers roller coasters, shopping, and spontaneous exploration.</td>
             </tr>
             <tr>
                 <td>2</td>
-                <td><b><i>Thrill-seeking Young Adult Locals</i></b></td>
-                <td>Cluster likes exciting rides, visits with friends.</td>
+                <td>**Tourist Explorer**</td>
+                <td>Tourists who enjoy mixed experiences and spontaneous navigation.</td>
             </tr>
             <tr>
                 <td>3</td>
-                <td><b><i>Experiential Locals</i></b></td>
-                <td>Visit for a good time, prioritising happiness.</td>
+                <td>**Family Fun-Seeker**</td>
+                <td>Families with young children and locals. Prefers food, general rides, and holiday visits.</td>
             </tr>
                 <td>4</td>
-                <td><b><i>Time optimisers</i></b></td>
-                <td>Young group, visits on weekdays, stays longer, likes shorter queues, and plans ahead.</td>
+                <td>**Young Family Planner**</td>
+                <td>Child-focused group, preferring planning, shows, and special events. Visits on public holidays.</td>
             </tr>
             <tr>
                 <td>5</td>
-                <td><b><i>Young Families</i></b></td>
-                <td>Visit roadshows, surprisingly dissatisfied, spent the least time.</td>
+                <td>**Budget-Conscious Adventurer**</td>
+                <td>Young adult locals prioritising cost, weather, and efficiency. Balances spontaneous exploration with queue management.</td>
             </tr>
             <tr>
                 <td>6</td>
-                <td><b><i>Experiential Tourist Families</i></b></td>
-                <td>Focus on souvenir shops and convenient locations.</td>
+                <td>**Event Enthusiast**</td>
+                <td>Tourists who visit for special events and prioritize shows and standard rides. Enjoys weekdays and public holidays.</td>
             </tr>
         </tbody>
     </table>
@@ -64,10 +64,10 @@ The clusters can be explained as such
 </html>
 
 ### Business Impact
-**_Young Tourists:_** Showcase various features.  
-**_Leisure Young Locals:_** Highlight new features and offer discounts.  
-**_Thrill-seeking Young Adult Locals:_** Promote thrill of exciting rides.  
-**_Experiential Families:_** Promote visits to parents as family bonding.  
-**_Time optimisers:_** Cater early-bird sales for large-scale events on social media and in schools.  
-**_Young Families:_** Increase family-friendly facilities e.g. pram-parking spots, to reduce dissatisfaction.  
-**_Experiential Tourist Families:_** Signage and maps in easy-access areas.
+**_All-Rounder:_** Showcase various features available.  
+**_Thrill-Seeking Socialite:_** Promote thrill of exciting rides.  
+**_Tourist Explorer:_** Highlight new features and offer discounts.  
+**_Family Fun-Seeker:_** Promote visits to parents as family bonding.  
+**_Young Family Planner:_** Increase family-friendly facilities e.g. pram-parking spots.  
+**_Budget-Conscious Adventurer:_** Cater early-bird sales for large-scale events on social media and in schools.  
+**_Event Enthusiast:_** Signage and maps in easy-access areas.
