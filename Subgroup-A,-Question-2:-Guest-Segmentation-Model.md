@@ -26,36 +26,36 @@ The clusters can be explained as such
         <tbody>
             <tr>
                 <td>0</td>
-                <td>**All-Rounder**</td>
+                <td><b>All-Rounder</b></td>
                 <td>A mix of visitors like families, friends, and solo travelers. Prefers a variety of attractions.</td>
             </tr>
             <tr>
                 <td>1</td>
-                <td>**Thrill-Seeking Socialite**</td>
+                <td><b>Thrill-Seeking Socialite</b></td>
                 <td>Young adults visiting with friends. Prefers roller coasters, shopping, and spontaneous exploration.</td>
             </tr>
             <tr>
                 <td>2</td>
-                <td>**Tourist Explorer**</td>
+                <td><b>Tourist Explorer</b></td>
                 <td>Tourists who enjoy mixed experiences and spontaneous navigation.</td>
             </tr>
             <tr>
                 <td>3</td>
-                <td>**Family Fun-Seeker**</td>
+                <td><b>Family Fun-Seeker</b></td>
                 <td>Families with young children and locals. Prefers food, general rides, and holiday visits.</td>
             </tr>
                 <td>4</td>
-                <td>**Young Family Planner**</td>
+                <td><b>Young Family Planner</b></td>
                 <td>Child-focused group, preferring planning, shows, and special events. Visits on public holidays.</td>
             </tr>
             <tr>
                 <td>5</td>
-                <td>**Budget-Conscious Adventurer**</td>
+                <td><b>Budget-Conscious Adventurer</b></td>
                 <td>Young adult locals prioritising cost, weather, and efficiency. Balances spontaneous exploration with queue management.</td>
             </tr>
             <tr>
                 <td>6</td>
-                <td>**Event Enthusiast**</td>
+                <td><b>Event Enthusiast</b></td>
                 <td>Tourists who visit for special events and prioritize shows and standard rides. Enjoys weekdays and public holidays.</td>
             </tr>
         </tbody>
