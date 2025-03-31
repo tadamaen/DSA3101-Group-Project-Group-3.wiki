@@ -10,19 +10,19 @@ Survey data was used to analyse each cluster’s sensitivity to external factors
 
 ### Key Insights
 
-Cluster 0, 1 and 2 visits during school holidays, with 0 also visiting on weekends. 1 and 2 are highly cost and weather-sensitive. 3 and 4 prefer school holidays and weekdays. 5 and 6 dominate public holidays. 4 and 5 are event-driven and least cost-sensitive. 4 and 6 are least weather-sensitive.
+School holidays and weekdays are the most popular across all clusters. 1 and 5 avoid public holidays. 4 dominates public holidays and weekdays but avoids weekends. 1 and 5 are highly cost- and weather-sensitive. 4 and 6 are least weather-sensitive and most event-driven. 
 
 Image 1: Preferred Visit Periods By Cluster 
 
-<img src="https://media-hosting.imagekit.io//71c01ac8907b446a/AQ5_Visit_Periods.png?Expires=1837572095&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=gz7JTRQlnXi4p~z56awoWE0GAZHU~aAiAx9pUwjRzfN2gdaHu6GctN~V8bu5iwOsMy2n5nB1nVlMUZaSB7VPNYNzMvXDTZWrCsul81bQ0Ly50T3tnorG-vnnPV5nlyMndRnU8GQua3uubC1wZ~3kvNQ9kIkoWBt2OSf8Wv8C0Qt~NSJx~hjYTfgD68dOi36HohtE0BC0Xv~i6e7PDUgV5rclJSJQeJtr-4jIrqtAPx5KeA6DlHd3T~nyGrOHexLW8cx8zEqAL6nOUaSOE6LIq5MCQYGqjVfOade3mMNVc8rztV5FSrgJHO-6ttm7T2JA0En~tH4QexLjl7Wd5z9Qqg__" alt="AQ5_Photo 1" width="600"/>
+<img src="https://media-hosting.imagekit.io/da39279f42aa42d1/Unknown.png?Expires=1838015765&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=nR5Odb3CgMBVNUEpmiJvsfkOlbgqjg2k7Wp~XKBe3AW4w~V~36eRhBHHH0KeuaKzq-Ot~YmiIuDtxkJ3Fs6Lbmubxk3SUnhwtWr63fexujFEiNADZzCX8PFfi8zlaIQiIcsZwhLddVLmJbWKZh62qjJyg9bXK8wxLuQXAAeI02CkBo~tyZgmX4qmAUX4onOt0HLGhqgJbIpHA3N1H53Vfyi~BXkWsz86bL7fHUOrgBcZxn0X1uFO~AdEjuH9tUXj2pvYTR5Xaokk7eM7-~sqVI85J6Y3DhcNEmmoKbmLKUPmwm2dVxSq~wgkNc~qhOxrKkI6Vy16kYWd8EyKve5cGA__" alt="AQ5_Photo 1" width="600"/>
 
 Image 2: Factors Influencing Visit Decisions By Cluster
 
-<img src="https://media-hosting.imagekit.io//91e751a14ad14095/AQ5_External_Factors.png?Expires=1837572115&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=SO9thPlztJ3BXJM-EPCKVE8RUXXE9hIsPDsIcbGGZvZV5ch14tV84isUOGoJCU-TfxKVdoWI4o2~35OTU30GluaWvYHPhyQs0nefIZNyWo-N~VHrE48RfzM~XtRE1B5JH~9ZcBK2-eOvg-3EwQpfMJactavv8AixP3yBv1dqaopHY0fxIPiWssQpOgvyNLVkC9VroPnLB6BKjKJdUpOTlFsUckD8HIdzLCANBRzFprTaMd-H9Xzs-lde29on7dpYIX-Pe4pkP19xKlKznWnwLzvhumCuCCdyYYE9OlUrYj-BgHkh6hQ5j9VT0DkPSzuzNupDKuwSqGaCDPd1P~ddTA__" alt="AQ5_Photo 2" width="600"/>
+<img src="https://media-hosting.imagekit.io/c05f564c044f4995/Unknown-2.png?Expires=1838015811&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=qhX6wLGl2eJUDOOnxKVXhLmtp-MFbxzoIRHwzAWb5twNPZ7SycLvWKqL2Amq2RlFnbABRFFovPrxchSvsOCdoTLMnFF8A3BGRYG2gFfa5ZnEiswkvB6UtD2yVPfuQaT-yDNLvJDDcTrHoQ~zVnq-i~LyWWTf87RFDwGW1ylaUxoFRH97rzYl3yy1JrZYlO0pdDBoKW-aCeqF6UgjcE0TKCuw2w435fMUY0Gm7bIjLv9PH7zWsUk4uM5qi6Y9GVK4i1ffvh-4D9zQgMFDR65Rxh5dxKF4VgaFmBUnEm63OinZRvxPmvUh3bNet-hctbybavGfkZytMwiMhvRJd-AWaQ__" alt="AQ5_Photo 2" width="600"/>
 
 Image 3: USS Events Influencing Visit Decisions By Cluster
 
-<img src="https://media-hosting.imagekit.io//76ce8a44cc10438b/AQ5_Attraction_Preference.png?Expires=1837572115&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=ggvFfP6fL-MkWiBVgrSwaD0tw4aNg6S11chVz3xGExrptrI0p~RAi6~AUQR1YXnCM94JoPbmIxZQnnvtbSbxUtr~yc9d08eCQ-f61dNvZQXvVtJtl0VhhBx~ExafCNCvOrwkhAExwdX9NADhF5twAkRuixwuqkZVCXIBIJNnsoI4g9pjVQjJ30tRva-ikII1o9YMEpn36jNXt5dKtyFYXSDNUnmE289jbJfRDa~5HlSCNQ24-PMuvR2nEmVPm~MQYJ0vf1CKJxaODorqKWn6tyxV01C2Ueux0yLqoLTsg~qWD~QGBd~hbZhI4OVOMhUbxWKHoyhQ9fpppUxj129~3w__" alt="AQ5_Photo 3" width="600"/>
+<img src="https://media-hosting.imagekit.io/8f8f5b43ff914c56/Unknown-3.png?Expires=1838015853&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=l9R0Du5PweRg8YdBBzW-gmgYI4Q9MxR6wo5AeG4Ym4a~RD0K9Vb-cwTI9RDpkO7w3DOZfDFGgzVddZH1oMOs7LXcIdh1qyUa-6cYjhHb5wtJtEDqFErai~y~V9LNInpBsB9CkUbFxuymtMaPIruFmfLLQtQaFwWST5zpeSm6VsoTejYMvR6JtdV3hOiBpzhPg4l492-kw0B6x9IeaK6LlXoqbRyoU95YqDqA9R1x2mUVkiJdUHIa~PMGthRovc4qAV8t2y~9MRkplzUV24d5VRW3UrU8Id9XafrPTi98KRtWzX0DH8I5ivJ7IG3JbejbnT9lj-xKng0Vjtfc3NxH3A__" alt="AQ5_Photo 3" width="600"/>
 
 ### Business Impact
 
