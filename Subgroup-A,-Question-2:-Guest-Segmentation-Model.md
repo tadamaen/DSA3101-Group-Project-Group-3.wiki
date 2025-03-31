@@ -5,7 +5,7 @@
 
 ### Data and Analysis
 Data from our survey results were cleaned, engineered with PCA and fitted into k-means.
-![k means figure](https://github.com/user-attachments/assets/91189fd0-7cff-4d4a-8231-8557f4ed9a53)
+![k means figure](https://github.com/user-attachments/assets/12ca8fee-f209-492e-8555-7edbef7d1c28)
 
 ### Key Insights
 The clusters can be explained as such
