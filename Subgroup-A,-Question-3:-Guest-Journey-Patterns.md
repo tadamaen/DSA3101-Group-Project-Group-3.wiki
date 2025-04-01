@@ -15,13 +15,12 @@ Image 1: Top 10 Visitor Journey Transitions Of USS
 
 
 
-Image 2: Top 5 Visitor Journey Transitions For A Cluster (Cluster 1 As An Example) 
+Image 2: Top 5 Visitor Journey Transitions For A Cluster (Cluster 6 As An Example) 
 
-<img src="https://media-hosting.imagekit.io/d6c77da691484180/photo_2025-03-29_11-44-08.jpg?Expires=1837827863&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=UdFQxGGWlP5IuOrs5iX8thh5vDawl1dgCxFdjvpygJZZ~IBNPHJtSg6rclQUkB9A6M3d4YKDgOYEkJAIfx-IH0sLd9CXGapcHMpUdWUgyJ~ECctyANfoWwLCtJQx4YON8fMh71IVc5q3kG2CfRrzrdQepVX~XDdlvHrMoswsk55rbMSYpvKgxhjp134pWHI2nUkf5SPoAjPvWGqB3vuvPpGcrCNmRLU5Wa2xP-7b14fYWCrZqNZxJxxD0YarQmIN~cmxWm365MTweAN3DYlcUzpOyfKHv1eWFvZkfvshnT4yN49GNw0K~84-0PZykjbHxefdkihhY-BxCjwjeQzL2A__" width="1000">
-
-<img src="https://media-hosting.imagekit.io/b2c131b3f1d94561/Cluster%201.png?Expires=1838104320&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=oSrVv2DZcYrI5o~3k0jHJnQG-jWxYHsjRZh78n6pwsO0Af~Ds3qJe0Le-Pbp2xO7bbJoJPg0JHe5tVFb9Vk6~gxhkwQJcvW5KPkRCRZS-~tk-~Rz26Kohghkpq~SlkbC7QtHZSANkzlwMxtwyFBRB8W5-4QeF8Itb1vnrBj1gnSFfNgVGM9-k6UXk4ZRrdnfJhSfIRZRWPv1DgUN4jujZ7vSlo7UfZlXmSPGuFNRW0i4zdjV4LWZM7skPm5vU01-VfRw8mhg1w09~7KpRw1iMrHhjga55zV0jrUg9MHsu3wiOvIm3ngBeVSyFRNwej-TwMDaXKAPdVfJzMKq~lcnsg__" 
-     alt="Cluster 1 Visualization" 
+<img src="https://media-hosting.imagekit.io/2b255ddd249d4e10/Cluster%206.png?Expires=1838104497&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=uXAV~TIM183KaTuwvK4pOlN4ydOTiJVjezu9JDohIBt1Xxm2CamqLO0r4FbPtr-W-V8WD6nfmMtti-s~Udzby2~yD2pLlpQYwtU4tPPedB5vHyg5g2ZNHJ6j3clo9M~n5H3~JlcuQNU4iguFqZ8Zfc6N5e4-KqdOsMztUCDHfnvHxABK5q9ds3PaTKsFtcyiYjDSTIuufYfmChhdiRIpEIuTYgYUZi1lyrH2uap6YxWMTPS0J9gqcL8hA27k~~gYaRm9oqPN4kYo10ES92gFDRtrD7lM26yNqwhyT~X6wxGr7JAyhcv5eL6Vg0AO-Kt-4xRqGsG3QJZ49iuGyTturQ__" 
+     alt="Cluster 6 Visualization" 
      width="1000" />
+
 
 * Souvenir Purchases Are Common in the Evening 
 * Roller Coasters Gain Popularity in the Afternoon 
